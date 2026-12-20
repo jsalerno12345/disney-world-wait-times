@@ -1,10 +1,10 @@
 {
  "meta": {
-  "snapshots": 235,
+  "snapshots": 236,
   "attractions_seen": 120,
   "queued_attractions": 83,
   "first_local": "2026-10-16T10:24:19",
-  "last_local": "2026-12-20T01:05:43",
+  "last_local": "2026-12-20T06:59:40",
   "days": 66
  },
  "latest": [],
@@ -1285,18 +1285,6 @@
    "worst_hour_wait": 26.0
   },
   {
-   "park_name": "EPCOT",
-   "ride_name": "Canada Far and Wide in Circle-Vision 360",
-   "land_name": "World Showcase",
-   "avg_wait": 13.8,
-   "max_wait": 15,
-   "obs": 142,
-   "best_hour": 9,
-   "best_hour_wait": 10.8,
-   "worst_hour": 15,
-   "worst_hour_wait": 15.0
-  },
-  {
    "park_name": "Magic Kingdom",
    "ride_name": "Astro Orbiter",
    "land_name": "Tomorrowland",
@@ -1307,6 +1295,18 @@
    "best_hour_wait": 7.7,
    "worst_hour": 16,
    "worst_hour_wait": 22.7
+  },
+  {
+   "park_name": "EPCOT",
+   "ride_name": "Canada Far and Wide in Circle-Vision 360",
+   "land_name": "World Showcase",
+   "avg_wait": 13.8,
+   "max_wait": 15,
+   "obs": 142,
+   "best_hour": 9,
+   "best_hour_wait": 10.8,
+   "worst_hour": 15,
+   "worst_hour_wait": 15.0
   },
   {
    "park_name": "EPCOT",
@@ -1357,18 +1357,6 @@
    "worst_hour_wait": 14.0
   },
   {
-   "park_name": "Magic Kingdom",
-   "ride_name": "Dumbo the Flying Elephant",
-   "land_name": "Fantasyland",
-   "avg_wait": 12.1,
-   "max_wait": 55,
-   "obs": 171,
-   "best_hour": 21,
-   "best_hour_wait": 5.9,
-   "worst_hour": 16,
-   "worst_hour_wait": 25.5
-  },
-  {
    "park_name": "Animal Kingdom",
    "ride_name": "Zootopia: Better Zoogether!",
    "land_name": "Discovery Island",
@@ -1379,6 +1367,18 @@
    "best_hour_wait": 10.0,
    "worst_hour": 10,
    "worst_hour_wait": 18.0
+  },
+  {
+   "park_name": "Magic Kingdom",
+   "ride_name": "Dumbo the Flying Elephant",
+   "land_name": "Fantasyland",
+   "avg_wait": 12.1,
+   "max_wait": 55,
+   "obs": 171,
+   "best_hour": 21,
+   "best_hour_wait": 5.9,
+   "worst_hour": 16,
+   "worst_hour_wait": 25.5
   },
   {
    "park_name": "Magic Kingdom",
@@ -1490,18 +1490,6 @@
   },
   {
    "park_name": "Magic Kingdom",
-   "ride_name": "Mad Tea Party",
-   "land_name": "Fantasyland",
-   "avg_wait": 9.5,
-   "max_wait": 40,
-   "obs": 169,
-   "best_hour": 21,
-   "best_hour_wait": 5.6,
-   "worst_hour": 16,
-   "worst_hour_wait": 15.9
-  },
-  {
-   "park_name": "Magic Kingdom",
    "ride_name": "The Magic Carpets of Aladdin",
    "land_name": "Adventureland",
    "avg_wait": 9.5,
@@ -1511,6 +1499,18 @@
    "best_hour_wait": 5.0,
    "worst_hour": 16,
    "worst_hour_wait": 18.6
+  },
+  {
+   "park_name": "Magic Kingdom",
+   "ride_name": "Mad Tea Party",
+   "land_name": "Fantasyland",
+   "avg_wait": 9.5,
+   "max_wait": 40,
+   "obs": 169,
+   "best_hour": 21,
+   "best_hour_wait": 5.6,
+   "worst_hour": 16,
+   "worst_hour_wait": 15.9
   },
   {
    "park_name": "Magic Kingdom",
