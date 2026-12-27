@@ -1,10 +1,10 @@
 {
  "meta": {
-  "snapshots": 263,
+  "snapshots": 264,
   "attractions_seen": 120,
   "queued_attractions": 83,
   "first_local": "2026-10-16T10:24:19",
-  "last_local": "2026-12-26T18:33:49",
+  "last_local": "2026-12-26T21:48:11",
   "days": 72
  },
  "latest": [
@@ -12,325 +12,85 @@
    "park_name": "Magic Kingdom",
    "ride_name": "TRON Lightcycle / Run",
    "land_name": "Tomorrowland",
-   "wait_time": 125
-  },
-  {
-   "park_name": "EPCOT",
-   "ride_name": "Guardians of the Galaxy: Cosmic Rewind",
-   "land_name": "World Discovery",
-   "wait_time": 95
-  },
-  {
-   "park_name": "Hollywood Studios",
-   "ride_name": "Slinky Dog Dash",
-   "land_name": "Toy Story Land",
-   "wait_time": 95
-  },
-  {
-   "park_name": "EPCOT",
-   "ride_name": "Test Track",
-   "land_name": "World Discovery",
    "wait_time": 90
-  },
-  {
-   "park_name": "Hollywood Studios",
-   "ride_name": "Star Wars: Rise of the Resistance",
-   "land_name": "Star Wars: Galaxy's Edge",
-   "wait_time": 75
-  },
-  {
-   "park_name": "EPCOT",
-   "ride_name": "Remy's Ratatouille Adventure",
-   "land_name": "World Showcase",
-   "wait_time": 70
-  },
-  {
-   "park_name": "Magic Kingdom",
-   "ride_name": "Space Mountain",
-   "land_name": "Tomorrowland",
-   "wait_time": 65
-  },
-  {
-   "park_name": "Hollywood Studios",
-   "ride_name": "The Twilight Zone\u2122 Tower of Terror",
-   "land_name": "Sunset Boulevard",
-   "wait_time": 65
   },
   {
    "park_name": "Magic Kingdom",
    "ride_name": "Peter Pan's Flight",
    "land_name": "Fantasyland",
-   "wait_time": 65
-  },
-  {
-   "park_name": "EPCOT",
-   "ride_name": "Frozen Ever After",
-   "land_name": "World Showcase",
-   "wait_time": 65
-  },
-  {
-   "park_name": "Animal Kingdom",
-   "ride_name": "Na'vi River Journey",
-   "land_name": "Pandora - The World of Avatar",
-   "wait_time": 65
-  },
-  {
-   "park_name": "Animal Kingdom",
-   "ride_name": "Avatar Flight of Passage",
-   "land_name": "Pandora - The World of Avatar",
    "wait_time": 60
   },
   {
-   "park_name": "Hollywood Studios",
-   "ride_name": "Mickey & Minnie's Runaway Railway",
-   "land_name": "Hollywood Boulevard",
-   "wait_time": 55
+   "park_name": "Magic Kingdom",
+   "ride_name": "Space Mountain",
+   "land_name": "Tomorrowland",
+   "wait_time": 35
   },
   {
    "park_name": "Magic Kingdom",
    "ride_name": "Seven Dwarfs Mine Train",
    "land_name": "Fantasyland",
-   "wait_time": 55
-  },
-  {
-   "park_name": "Magic Kingdom",
-   "ride_name": "Jingle Cruise",
-   "land_name": null,
-   "wait_time": 55
-  },
-  {
-   "park_name": "Magic Kingdom",
-   "ride_name": "Haunted Mansion",
-   "land_name": "Liberty Square",
-   "wait_time": 50
+   "wait_time": 35
   },
   {
    "park_name": "Magic Kingdom",
    "ride_name": "Buzz Lightyear\u2019s Space Ranger Spin",
    "land_name": "Tomorrowland",
-   "wait_time": 50
-  },
-  {
-   "park_name": "Magic Kingdom",
-   "ride_name": "\"it's a small world\"",
-   "land_name": "Fantasyland",
-   "wait_time": 45
-  },
-  {
-   "park_name": "Hollywood Studios",
-   "ride_name": "Alien Swirling Saucers",
-   "land_name": "Toy Story Land",
-   "wait_time": 40
-  },
-  {
-   "park_name": "Magic Kingdom",
-   "ride_name": "Meet Ariel at Her Grotto",
-   "land_name": "Fantasyland",
-   "wait_time": 40
-  },
-  {
-   "park_name": "Hollywood Studios",
-   "ride_name": "Meet Disney Stars at Red Carpet Dreams",
-   "land_name": "Commissary Lane",
-   "wait_time": 40
-  },
-  {
-   "park_name": "EPCOT",
-   "ride_name": "Living with the Land \u2013 Glimmering Greenhouses",
-   "land_name": null,
-   "wait_time": 40
-  },
-  {
-   "park_name": "Magic Kingdom",
-   "ride_name": "Dumbo the Flying Elephant",
-   "land_name": "Fantasyland",
-   "wait_time": 40
-  },
-  {
-   "park_name": "Magic Kingdom",
-   "ride_name": "Under the Sea - Journey of The Little Mermaid",
-   "land_name": "Fantasyland",
-   "wait_time": 40
-  },
-  {
-   "park_name": "Magic Kingdom",
-   "ride_name": "Big Thunder Mountain Railroad",
-   "land_name": "Frontierland",
-   "wait_time": 40
-  },
-  {
-   "park_name": "Animal Kingdom",
-   "ride_name": "Kilimanjaro Safaris: Twilight Tales \u2014 Limited Time Offering",
-   "land_name": null,
-   "wait_time": 40
-  },
-  {
-   "park_name": "Magic Kingdom",
-   "ride_name": "Meet Mickey at Town Square Theater",
-   "land_name": "Main Street, U.S.A.",
-   "wait_time": 40
-  },
-  {
-   "park_name": "Magic Kingdom",
-   "ride_name": "Astro Orbiter",
-   "land_name": "Tomorrowland",
-   "wait_time": 40
-  },
-  {
-   "park_name": "Magic Kingdom",
-   "ride_name": "Tomorrowland Speedway",
-   "land_name": "Tomorrowland",
-   "wait_time": 40
-  },
-  {
-   "park_name": "Magic Kingdom",
-   "ride_name": "Pirates of the Caribbean",
-   "land_name": "Adventureland",
-   "wait_time": 35
-  },
-  {
-   "park_name": "Animal Kingdom",
-   "ride_name": "Expedition Everest - Legend of the Forbidden Mountain",
-   "land_name": "Asia",
-   "wait_time": 35
-  },
-  {
-   "park_name": "Magic Kingdom",
-   "ride_name": "Meet Cinderella and Princess Tiana at Princess Fairytale Hall",
-   "land_name": "Fantasyland",
-   "wait_time": 35
-  },
-  {
-   "park_name": "Magic Kingdom",
-   "ride_name": "Meet Daring Disney Pals as Circus Stars at Pete's Silly Sideshow",
-   "land_name": "Fantasyland",
-   "wait_time": 35
-  },
-  {
-   "park_name": "Magic Kingdom",
-   "ride_name": "Meet Dashing Disney Pals as Circus Stars at Pete's Silly Sideshow",
-   "land_name": "Fantasyland",
-   "wait_time": 35
-  },
-  {
-   "park_name": "Magic Kingdom",
-   "ride_name": "Meet Visiting Princesses at Princess Fairytale Hall",
-   "land_name": "Fantasyland",
-   "wait_time": 30
-  },
-  {
-   "park_name": "Magic Kingdom",
-   "ride_name": "Mad Tea Party",
-   "land_name": "Fantasyland",
-   "wait_time": 30
+   "wait_time": 25
   },
   {
    "park_name": "Magic Kingdom",
    "ride_name": "The Many Adventures of Winnie the Pooh",
    "land_name": "Fantasyland",
-   "wait_time": 30
-  },
-  {
-   "park_name": "EPCOT",
-   "ride_name": "Soarin' Across America",
-   "land_name": "World Nature",
-   "wait_time": 30
-  },
-  {
-   "park_name": "Magic Kingdom",
-   "ride_name": "Prince Charming Regal Carrousel",
-   "land_name": "Fantasyland",
-   "wait_time": 30
-  },
-  {
-   "park_name": "Magic Kingdom",
-   "ride_name": "The Magic Carpets of Aladdin",
-   "land_name": "Adventureland",
-   "wait_time": 25
-  },
-  {
-   "park_name": "EPCOT",
-   "ride_name": "Meet Beloved Disney Pals at Mickey & Friends",
-   "land_name": "World Celebration",
    "wait_time": 25
   },
   {
    "park_name": "Magic Kingdom",
-   "ride_name": "The Barnstormer",
-   "land_name": "Fantasyland",
+   "ride_name": "Tiana's Bayou Adventure",
+   "land_name": "Frontierland",
    "wait_time": 25
   },
   {
    "park_name": "Magic Kingdom",
-   "ride_name": "Tomorrowland Transit Authority PeopleMover",
+   "ride_name": "Meet Mickey at Town Square Theater",
+   "land_name": "Main Street, U.S.A.",
+   "wait_time": 25
+  },
+  {
+   "park_name": "Magic Kingdom",
+   "ride_name": "Astro Orbiter",
    "land_name": "Tomorrowland",
-   "wait_time": 25
-  },
-  {
-   "park_name": "EPCOT",
-   "ride_name": "Mission: SPACE",
-   "land_name": "World Discovery",
-   "wait_time": 20
-  },
-  {
-   "park_name": "Hollywood Studios",
-   "ride_name": "Millennium Falcon: Smugglers Run",
-   "land_name": "Star Wars: Galaxy's Edge",
    "wait_time": 20
   },
   {
    "park_name": "Magic Kingdom",
-   "ride_name": "Mickey's PhilharMagic",
+   "ride_name": "Dumbo the Flying Elephant",
    "land_name": "Fantasyland",
    "wait_time": 20
   },
   {
    "park_name": "Magic Kingdom",
-   "ride_name": "The Hall of Presidents",
+   "ride_name": "Mad Tea Party",
+   "land_name": "Fantasyland",
+   "wait_time": 20
+  },
+  {
+   "park_name": "Magic Kingdom",
+   "ride_name": "Big Thunder Mountain Railroad",
+   "land_name": "Frontierland",
+   "wait_time": 20
+  },
+  {
+   "park_name": "Magic Kingdom",
+   "ride_name": "Jingle Cruise",
+   "land_name": null,
+   "wait_time": 15
+  },
+  {
+   "park_name": "Magic Kingdom",
+   "ride_name": "Haunted Mansion",
    "land_name": "Liberty Square",
    "wait_time": 15
-  },
-  {
-   "park_name": "EPCOT",
-   "ride_name": "Spaceship Earth",
-   "land_name": "World Celebration",
-   "wait_time": 15
-  },
-  {
-   "park_name": "EPCOT",
-   "ride_name": "Turtle Talk With Crush",
-   "land_name": "World Nature",
-   "wait_time": 15
-  },
-  {
-   "park_name": "EPCOT",
-   "ride_name": "Gran Fiesta Tour Starring The Three Caballeros",
-   "land_name": "World Showcase",
-   "wait_time": 10
-  },
-  {
-   "park_name": "Hollywood Studios",
-   "ride_name": "Vacation Fun - An Original Animated Short with Mickey & Minnie",
-   "land_name": "Echo Lake",
-   "wait_time": 10
-  },
-  {
-   "park_name": "Magic Kingdom",
-   "ride_name": "Country Bear Musical Jamboree",
-   "land_name": "Frontierland",
-   "wait_time": 10
-  },
-  {
-   "park_name": "Magic Kingdom",
-   "ride_name": "Enchanted Tales with Belle",
-   "land_name": "Fantasyland",
-   "wait_time": 10
-  },
-  {
-   "park_name": "Animal Kingdom",
-   "ride_name": "Zootopia: Better Zoogether!",
-   "land_name": "Discovery Island",
-   "wait_time": 10
   },
   {
    "park_name": "Magic Kingdom",
@@ -345,27 +105,57 @@
    "wait_time": 10
   },
   {
-   "park_name": "Hollywood Studios",
-   "ride_name": "Star Tours \u2013 The Adventures Continue",
-   "land_name": "Echo Lake",
-   "wait_time": 5
+   "park_name": "Magic Kingdom",
+   "ride_name": "Mickey's PhilharMagic",
+   "land_name": "Fantasyland",
+   "wait_time": 10
   },
   {
-   "park_name": "EPCOT",
-   "ride_name": "Journey Into Imagination With Figment",
-   "land_name": "World Celebration",
-   "wait_time": 5
+   "park_name": "Magic Kingdom",
+   "ride_name": "The Barnstormer",
+   "land_name": "Fantasyland",
+   "wait_time": 10
   },
   {
-   "park_name": "EPCOT",
-   "ride_name": "The Seas with Nemo & Friends",
-   "land_name": "World Nature",
+   "park_name": "Magic Kingdom",
+   "ride_name": "Country Bear Musical Jamboree",
+   "land_name": "Frontierland",
+   "wait_time": 10
+  },
+  {
+   "park_name": "Magic Kingdom",
+   "ride_name": "Under the Sea - Journey of The Little Mermaid",
+   "land_name": "Fantasyland",
    "wait_time": 5
   },
   {
    "park_name": "Magic Kingdom",
-   "ride_name": "Tiana's Bayou Adventure",
-   "land_name": "Frontierland",
+   "ride_name": "The Magic Carpets of Aladdin",
+   "land_name": "Adventureland",
+   "wait_time": 5
+  },
+  {
+   "park_name": "Magic Kingdom",
+   "ride_name": "Prince Charming Regal Carrousel",
+   "land_name": "Fantasyland",
+   "wait_time": 5
+  },
+  {
+   "park_name": "Magic Kingdom",
+   "ride_name": "\"it's a small world\"",
+   "land_name": "Fantasyland",
+   "wait_time": 5
+  },
+  {
+   "park_name": "Magic Kingdom",
+   "ride_name": "Tomorrowland Speedway",
+   "land_name": "Tomorrowland",
+   "wait_time": 5
+  },
+  {
+   "park_name": "Magic Kingdom",
+   "ride_name": "Tomorrowland Transit Authority PeopleMover",
+   "land_name": "Tomorrowland",
    "wait_time": 5
   },
   {
@@ -375,42 +165,18 @@
    "wait_time": 5
   },
   {
-   "park_name": "EPCOT",
-   "ride_name": "Canada Far and Wide in Circle-Vision 360",
-   "land_name": "World Showcase",
-   "wait_time": 0
-  },
-  {
-   "park_name": "EPCOT",
-   "ride_name": "Journey of Water, Inspired by Moana",
-   "land_name": "World Nature",
-   "wait_time": 0
+   "park_name": "Magic Kingdom",
+   "ride_name": "Pirates of the Caribbean",
+   "land_name": "Adventureland",
+   "wait_time": 5
   }
  ],
  "park_now": [
   {
-   "park_name": "Hollywood Studios",
-   "avg_wait": 45.0,
-   "max_wait": 95,
-   "open_queued": 9
-  },
-  {
-   "park_name": "Animal Kingdom",
-   "avg_wait": 42.0,
-   "max_wait": 65,
-   "open_queued": 5
-  },
-  {
    "park_name": "Magic Kingdom",
-   "avg_wait": 35.6,
-   "max_wait": 125,
-   "open_queued": 34
-  },
-  {
-   "park_name": "EPCOT",
-   "avg_wait": 32.3,
-   "max_wait": 95,
-   "open_queued": 15
+   "avg_wait": 19.3,
+   "max_wait": 90,
+   "open_queued": 27
   }
  ],
  "by_hour": [
@@ -771,8 +537,8 @@
   {
    "park_name": "Magic Kingdom",
    "local_hour": 21,
-   "avg_wait": 13.2,
-   "obs": 457
+   "avg_wait": 13.6,
+   "obs": 484
   },
   {
    "park_name": "Magic Kingdom",
@@ -974,7 +740,7 @@
    "park_name": "Magic Kingdom",
    "weekday_num": 6,
    "local_weekday": "Saturday",
-   "avg_wait": 24.4,
+   "avg_wait": 24.3,
    "days": 11
   },
   {
@@ -1026,9 +792,9 @@
    "park_name": "Magic Kingdom",
    "ride_name": "TRON Lightcycle / Run",
    "land_name": "Tomorrowland",
-   "avg_wait": 57.5,
+   "avg_wait": 57.7,
    "max_wait": 150,
-   "obs": 184,
+   "obs": 185,
    "best_hour": 9,
    "best_hour_wait": 41.7,
    "worst_hour": 16,
@@ -1066,7 +832,7 @@
    "max_wait": 50,
    "obs": 1,
    "best_hour": 21,
-   "best_hour_wait": 24.1,
+   "best_hour_wait": 23.3,
    "worst_hour": 16,
    "worst_hour_wait": 60.6
   },
@@ -1098,11 +864,11 @@
    "park_name": "Magic Kingdom",
    "ride_name": "Seven Dwarfs Mine Train",
    "land_name": "Fantasyland",
-   "avg_wait": 41.9,
+   "avg_wait": 41.8,
    "max_wait": 125,
-   "obs": 183,
+   "obs": 184,
    "best_hour": 21,
-   "best_hour_wait": 27.6,
+   "best_hour_wait": 28.0,
    "worst_hour": 16,
    "worst_hour_wait": 61.4
   },
@@ -1146,11 +912,11 @@
    "park_name": "Magic Kingdom",
    "ride_name": "Jingle Cruise",
    "land_name": null,
-   "avg_wait": 39.9,
+   "avg_wait": 39.7,
    "max_wait": 120,
-   "obs": 114,
+   "obs": 115,
    "best_hour": 21,
-   "best_hour_wait": 24.1,
+   "best_hour_wait": 23.3,
    "worst_hour": 16,
    "worst_hour_wait": 60.6
   },
@@ -1167,18 +933,6 @@
    "worst_hour_wait": 57.5
   },
   {
-   "park_name": "EPCOT",
-   "ride_name": "Meet Anna and Elsa at Royal Sommerhus",
-   "land_name": "World Showcase",
-   "avg_wait": 38.0,
-   "max_wait": 90,
-   "obs": 110,
-   "best_hour": 15,
-   "best_hour_wait": 29.3,
-   "worst_hour": 9,
-   "worst_hour_wait": 66.7
-  },
-  {
    "park_name": "Hollywood Studios",
    "ride_name": "Toy Story Mania!",
    "land_name": "Pixar Plaza",
@@ -1191,14 +945,26 @@
    "worst_hour_wait": 48.3
   },
   {
+   "park_name": "EPCOT",
+   "ride_name": "Meet Anna and Elsa at Royal Sommerhus",
+   "land_name": "World Showcase",
+   "avg_wait": 38.0,
+   "max_wait": 90,
+   "obs": 110,
+   "best_hour": 15,
+   "best_hour_wait": 29.3,
+   "worst_hour": 9,
+   "worst_hour_wait": 66.7
+  },
+  {
    "park_name": "Magic Kingdom",
    "ride_name": "Peter Pan's Flight",
    "land_name": "Fantasyland",
-   "avg_wait": 37.2,
+   "avg_wait": 37.3,
    "max_wait": 85,
-   "obs": 183,
-   "best_hour": 21,
-   "best_hour_wait": 25.3,
+   "obs": 184,
+   "best_hour": 20,
+   "best_hour_wait": 25.4,
    "worst_hour": 16,
    "worst_hour_wait": 50.0
   },
@@ -1256,23 +1022,11 @@
    "land_name": "Tomorrowland",
    "avg_wait": 30.5,
    "max_wait": 120,
-   "obs": 182,
+   "obs": 183,
    "best_hour": 21,
-   "best_hour_wait": 16.2,
+   "best_hour_wait": 16.7,
    "worst_hour": 16,
    "worst_hour_wait": 53.2
-  },
-  {
-   "park_name": "EPCOT",
-   "ride_name": "Living with the Land",
-   "land_name": null,
-   "avg_wait": 30.0,
-   "max_wait": 30,
-   "obs": 1,
-   "best_hour": 9,
-   "best_hour_wait": 10.0,
-   "worst_hour": 20,
-   "worst_hour_wait": 70.0
   },
   {
    "park_name": "Magic Kingdom",
@@ -1285,6 +1039,18 @@
    "best_hour_wait": 16.2,
    "worst_hour": 17,
    "worst_hour_wait": 42.7
+  },
+  {
+   "park_name": "EPCOT",
+   "ride_name": "Living with the Land",
+   "land_name": null,
+   "avg_wait": 30.0,
+   "max_wait": 30,
+   "obs": 1,
+   "best_hour": 9,
+   "best_hour_wait": 10.0,
+   "worst_hour": 20,
+   "worst_hour_wait": 70.0
   },
   {
    "park_name": "EPCOT",
@@ -1338,9 +1104,9 @@
    "park_name": "Magic Kingdom",
    "ride_name": "Big Thunder Mountain Railroad",
    "land_name": "Frontierland",
-   "avg_wait": 28.0,
+   "avg_wait": 27.9,
    "max_wait": 85,
-   "obs": 174,
+   "obs": 175,
    "best_hour": 20,
    "best_hour_wait": 13.3,
    "worst_hour": 16,
@@ -1350,11 +1116,11 @@
    "park_name": "Magic Kingdom",
    "ride_name": "Space Mountain",
    "land_name": "Tomorrowland",
-   "avg_wait": 27.6,
+   "avg_wait": 27.7,
    "max_wait": 105,
-   "obs": 176,
+   "obs": 177,
    "best_hour": 21,
-   "best_hour_wait": 18.9,
+   "best_hour_wait": 19.8,
    "worst_hour": 16,
    "worst_hour_wait": 44.5
   },
@@ -1371,6 +1137,18 @@
    "worst_hour_wait": 40.0
   },
   {
+   "park_name": "Magic Kingdom",
+   "ride_name": "The Many Adventures of Winnie the Pooh",
+   "land_name": "Fantasyland",
+   "avg_wait": 26.8,
+   "max_wait": 70,
+   "obs": 176,
+   "best_hour": 20,
+   "best_hour_wait": 15.7,
+   "worst_hour": 16,
+   "worst_hour_wait": 40.5
+  },
+  {
    "park_name": "Animal Kingdom",
    "ride_name": "Meet Favorite Disney Pals at Adventurers Outpost",
    "land_name": "Discovery Island",
@@ -1381,18 +1159,6 @@
    "best_hour_wait": 21.4,
    "worst_hour": 17,
    "worst_hour_wait": 42.4
-  },
-  {
-   "park_name": "Magic Kingdom",
-   "ride_name": "The Many Adventures of Winnie the Pooh",
-   "land_name": "Fantasyland",
-   "avg_wait": 26.8,
-   "max_wait": 70,
-   "obs": 175,
-   "best_hour": 20,
-   "best_hour_wait": 15.7,
-   "worst_hour": 16,
-   "worst_hour_wait": 40.5
   },
   {
    "park_name": "Hollywood Studios",
@@ -1444,18 +1210,6 @@
   },
   {
    "park_name": "Magic Kingdom",
-   "ride_name": "Haunted Mansion",
-   "land_name": "Liberty Square",
-   "avg_wait": 23.8,
-   "max_wait": 70,
-   "obs": 184,
-   "best_hour": 21,
-   "best_hour_wait": 13.7,
-   "worst_hour": 16,
-   "worst_hour_wait": 33.0
-  },
-  {
-   "park_name": "Magic Kingdom",
    "ride_name": "Jungle Cruise",
    "land_name": "Adventureland",
    "avg_wait": 23.8,
@@ -1465,6 +1219,18 @@
    "best_hour_wait": 5.7,
    "worst_hour": 15,
    "worst_hour_wait": 39.2
+  },
+  {
+   "park_name": "Magic Kingdom",
+   "ride_name": "Haunted Mansion",
+   "land_name": "Liberty Square",
+   "avg_wait": 23.7,
+   "max_wait": 70,
+   "obs": 185,
+   "best_hour": 21,
+   "best_hour_wait": 13.8,
+   "worst_hour": 16,
+   "worst_hour_wait": 33.0
   },
   {
    "park_name": "Magic Kingdom",
@@ -1554,9 +1320,9 @@
    "park_name": "Magic Kingdom",
    "ride_name": "Tiana's Bayou Adventure",
    "land_name": "Frontierland",
-   "avg_wait": 17.6,
+   "avg_wait": 17.7,
    "max_wait": 85,
-   "obs": 102,
+   "obs": 103,
    "best_hour": 9,
    "best_hour_wait": 5.0,
    "worst_hour": 17,
@@ -1568,7 +1334,7 @@
    "land_name": "Main Street, U.S.A.",
    "avg_wait": 17.4,
    "max_wait": 45,
-   "obs": 146,
+   "obs": 147,
    "best_hour": 14,
    "best_hour_wait": 10.0,
    "worst_hour": 10,
@@ -1638,11 +1404,11 @@
    "park_name": "Magic Kingdom",
    "ride_name": "Pirates of the Caribbean",
    "land_name": "Adventureland",
-   "avg_wait": 15.9,
+   "avg_wait": 15.8,
    "max_wait": 60,
-   "obs": 180,
+   "obs": 181,
    "best_hour": 21,
-   "best_hour_wait": 5.6,
+   "best_hour_wait": 5.5,
    "worst_hour": 16,
    "worst_hour_wait": 27.7
   },
@@ -1674,9 +1440,9 @@
    "park_name": "Magic Kingdom",
    "ride_name": "Astro Orbiter",
    "land_name": "Tomorrowland",
-   "avg_wait": 14.9,
+   "avg_wait": 15.0,
    "max_wait": 50,
-   "obs": 189,
+   "obs": 190,
    "best_hour": 20,
    "best_hour_wait": 7.7,
    "worst_hour": 16,
@@ -1719,18 +1485,6 @@
    "worst_hour_wait": 26.0
   },
   {
-   "park_name": "Magic Kingdom",
-   "ride_name": "Under the Sea - Journey of The Little Mermaid",
-   "land_name": "Fantasyland",
-   "avg_wait": 13.7,
-   "max_wait": 55,
-   "obs": 186,
-   "best_hour": 21,
-   "best_hour_wait": 5.0,
-   "worst_hour": 16,
-   "worst_hour_wait": 31.4
-  },
-  {
    "park_name": "EPCOT",
    "ride_name": "Canada Far and Wide in Circle-Vision 360",
    "land_name": "World Showcase",
@@ -1744,13 +1498,25 @@
   },
   {
    "park_name": "Magic Kingdom",
+   "ride_name": "Under the Sea - Journey of The Little Mermaid",
+   "land_name": "Fantasyland",
+   "avg_wait": 13.6,
+   "max_wait": 55,
+   "obs": 187,
+   "best_hour": 21,
+   "best_hour_wait": 5.0,
+   "worst_hour": 16,
+   "worst_hour_wait": 31.4
+  },
+  {
+   "park_name": "Magic Kingdom",
    "ride_name": "Mickey's PhilharMagic",
    "land_name": "Fantasyland",
    "avg_wait": 12.7,
    "max_wait": 30,
-   "obs": 150,
+   "obs": 151,
    "best_hour": 21,
-   "best_hour_wait": 11.7,
+   "best_hour_wait": 11.5,
    "worst_hour": 17,
    "worst_hour_wait": 14.1
   },
@@ -1760,9 +1526,9 @@
    "land_name": "Fantasyland",
    "avg_wait": 12.6,
    "max_wait": 55,
-   "obs": 191,
-   "best_hour": 21,
-   "best_hour_wait": 5.8,
+   "obs": 192,
+   "best_hour": 20,
+   "best_hour_wait": 6.0,
    "worst_hour": 16,
    "worst_hour_wait": 25.5
   },
@@ -1770,11 +1536,11 @@
    "park_name": "Magic Kingdom",
    "ride_name": "The Barnstormer",
    "land_name": "Fantasyland",
-   "avg_wait": 12.6,
+   "avg_wait": 12.5,
    "max_wait": 50,
-   "obs": 188,
+   "obs": 189,
    "best_hour": 21,
-   "best_hour_wait": 5.3,
+   "best_hour_wait": 5.5,
    "worst_hour": 16,
    "worst_hour_wait": 25.0
   },
@@ -1794,9 +1560,9 @@
    "park_name": "Magic Kingdom",
    "ride_name": "\"it's a small world\"",
    "land_name": "Fantasyland",
-   "avg_wait": 12.2,
+   "avg_wait": 12.1,
    "max_wait": 55,
-   "obs": 183,
+   "obs": 184,
    "best_hour": 20,
    "best_hour_wait": 5.0,
    "worst_hour": 16,
@@ -1806,9 +1572,9 @@
    "park_name": "Magic Kingdom",
    "ride_name": "Tomorrowland Speedway",
    "land_name": "Tomorrowland",
-   "avg_wait": 12.1,
+   "avg_wait": 12.0,
    "max_wait": 50,
-   "obs": 191,
+   "obs": 192,
    "best_hour": 20,
    "best_hour_wait": 8.7,
    "worst_hour": 16,
@@ -1840,23 +1606,11 @@
   },
   {
    "park_name": "Magic Kingdom",
-   "ride_name": "Monsters, Inc. Laugh Floor",
-   "land_name": "Tomorrowland",
-   "avg_wait": 10.3,
-   "max_wait": 20,
-   "obs": 160,
-   "best_hour": 9,
-   "best_hour_wait": 6.9,
-   "worst_hour": 16,
-   "worst_hour_wait": 11.4
-  },
-  {
-   "park_name": "Magic Kingdom",
    "ride_name": "Tomorrowland Transit Authority PeopleMover",
    "land_name": "Tomorrowland",
    "avg_wait": 10.3,
    "max_wait": 30,
-   "obs": 188,
+   "obs": 189,
    "best_hour": 9,
    "best_hour_wait": 5.0,
    "worst_hour": 16,
@@ -1864,13 +1618,25 @@
   },
   {
    "park_name": "Magic Kingdom",
+   "ride_name": "Monsters, Inc. Laugh Floor",
+   "land_name": "Tomorrowland",
+   "avg_wait": 10.3,
+   "max_wait": 20,
+   "obs": 161,
+   "best_hour": 9,
+   "best_hour_wait": 6.9,
+   "worst_hour": 16,
+   "worst_hour_wait": 11.4
+  },
+  {
+   "park_name": "Magic Kingdom",
    "ride_name": "Mad Tea Party",
    "land_name": "Fantasyland",
-   "avg_wait": 9.9,
+   "avg_wait": 10.0,
    "max_wait": 40,
-   "obs": 189,
-   "best_hour": 21,
-   "best_hour_wait": 5.8,
+   "obs": 190,
+   "best_hour": 9,
+   "best_hour_wait": 6.2,
    "worst_hour": 16,
    "worst_hour_wait": 15.9
   },
@@ -1892,7 +1658,7 @@
    "land_name": "Adventureland",
    "avg_wait": 9.7,
    "max_wait": 15,
-   "obs": 153,
+   "obs": 154,
    "best_hour": 13,
    "best_hour_wait": 8.9,
    "worst_hour": 10,
@@ -1904,7 +1670,7 @@
    "land_name": "Adventureland",
    "avg_wait": 9.7,
    "max_wait": 45,
-   "obs": 187,
+   "obs": 188,
    "best_hour": 21,
    "best_hour_wait": 5.0,
    "worst_hour": 16,
@@ -1916,7 +1682,7 @@
    "land_name": "Frontierland",
    "avg_wait": 9.4,
    "max_wait": 10,
-   "obs": 151,
+   "obs": 152,
    "best_hour": 9,
    "best_hour_wait": 6.2,
    "worst_hour": 10,
@@ -1976,7 +1742,7 @@
    "land_name": "Fantasyland",
    "avg_wait": 8.0,
    "max_wait": 40,
-   "obs": 182,
+   "obs": 183,
    "best_hour": 9,
    "best_hour_wait": 5.0,
    "worst_hour": 16,
@@ -2000,7 +1766,7 @@
    "land_name": "Adventureland",
    "avg_wait": 4.7,
    "max_wait": 5,
-   "obs": 188,
+   "obs": 189,
    "best_hour": 16,
    "best_hour_wait": 4.1,
    "worst_hour": 9,
